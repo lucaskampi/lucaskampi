@@ -1,16 +1,18 @@
-## Hi there 👋
+# Lucas Kampi 
 
-<!--
-**lucaskampi/lucaskampi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📸 [Instagram](#)  🔗 [YouTube](#)  📊 [LinkedIn](#)  💼 [Portfolio](#)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hello World! <img max-width="100%" height="22" alt="image" src="https://github.com/user-attachments/assets/fe9801fd-ac54-4fc3-b6a4-a0179474bf35" />
+  
+
+I'm a Software Engineer passionate about solving problems with technology and creating different solutions.
+
+Just a guy into AI/LLM, Web3, investing and MMA.
+
+- 🏡 I love being around my family.
+- ✈️ I also love traveling and getting to know new places, cultures and history.
+- 💻 I enjoy spending time in front of my computer.
+- 🤼‍♂️ Grappling hobbyist and MMA enthusiast.
+- 👷‍♂️ Passionate about startups and building innovative tools.
