@@ -1,17 +1,39 @@
-# Lucas Kampi 
 
-📸 [Instagram](#)  📊 [LinkedIn](#)  💼 [Portfolio](#)
+<h1 align="center">Hi everyone! 👋 I'm Lucas Maia</h1>
 
-## Hello World! <img max-width="100%" height="22" alt="image" src="https://github.com/user-attachments/assets/fe9801fd-ac54-4fc3-b6a4-a0179474bf35" />
-  
+<div align="left">
+     <h3 align="center">Full Stack Engineer</h3>
+   <div align='center' style='display:inline-block;margin-bottom:15px'>
+      <img align="center" alt="Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
+      <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+      <img align="center" alt="Node" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+      <img align="center" alt="Next" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg">
+      <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+   </div>
+ </div>
+<br>     
 
-I'm a Software Engineer passionate about solving problems with technology and creating different solutions.
-
-Just a guy into AI/LLM, Web3, investing and MMA.
-
-- 🏡 I love being around my family.
-- ✈️ I also love traveling and getting to know new places, cultures and history.
-- 💻 I enjoy spending time in front of my computer.
+```diff
++ 👷‍♂️ I venture into building personal projects to study new techs.
++ 🛠️ Currently studying: Go and Solidity.
 - 🤼‍♂️ Grappling hobbyist and MMA enthusiast.
-- 👷‍♂️ Passionate about startups and building innovative tools.
----
+! 📫 Feel free to get in touch!
+```
+
+<div align="center">
+  <br>
+  <img src="http://github-readme-streak-stats.herokuapp.com?user=lucaskampi&theme=black-ice&hide_border=true&background=DD272700" />
+</div>
+
+##
+
+<h3 align="left">Get in touch!👇</h3>
+<a href = "mailto:lucasclmaia0@gmail.com" align="left">
+  <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
+</a>
+<a href="https://www.linkedin.com/in/lucaskmpz/" target="_blank" align="left">
+  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
+</a> 
+<a href="https://notgonnalie.blog" target="_blank">
+  <img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog">
+</a>
