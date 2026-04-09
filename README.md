@@ -22,7 +22,7 @@
 
 <div align="center">
   <br>
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=lucaskampi&theme=black-ice&hide_border=true&background=DD272700" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=lucaskampi&theme=black-ice&hide_border=true&background=DD272700" />
 </div>
 
 ##
